@@ -62,9 +62,11 @@ This work:
 
 **Definition 1 (Entity and Characterization)**
 Let $\mathcal{E}$ be the space of all entities (users, applications, objects, environments, etc.) and $\mathcal{F}$ be the space of all possible characterization information. Denote by $\mathcal{P}(\mathcal{F})$ the power set of $\mathcal{F}$. For any entity $e \in \mathcal{E}$, define the situational characterization function:
+
 $$
 \text{Char}: \mathcal{E} \rightarrow \mathcal{P}(\mathcal{F})
 $$
+
 where $\text{Char}(e)$ returns the set of information characterizing entity $e$.
 
 For example, when a user types “Search related documentation for me” in the [Gemini CLI](https://github.com/google-gemini/gemini-cli), the relevant entities $e$ can include the user, the Gemini CLI application, the terminal environment, external tools, memory modules, and backend model services. Here, $\text{Char}(e)$ can describe the user (e.g., the input prompt), the application (e.g., system instructions or configuration), the environment (e.g., current working directory), external tools (e.g., available plugins), short-term or long-term memory modules (e.g., session history or stored knowledge), and the model service (e.g., supported capabilities or response format).
