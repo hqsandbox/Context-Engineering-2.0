@@ -331,8 +331,8 @@ Language Models</b></i>, Mei et al.,<a href="https://arxiv.org/abs/2507.13334" t
 
 <li>
   <i><b>PromptCap: Prompt-guided zero-shot image captioning</b></i>, Wang et al.,
-  <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Wang_PromptCap_Prompt-guided_Zero-shot_Image_Captioning_CVPR_2024_paper.html" target="_blank">
-    <img src="https://img.shields.io/badge/CVPR-2024-purple" alt="CVPR Badge">
+  <a href="https://arxiv.org/abs/2211.09699" target="_blank">
+    <img src="https://img.shields.io/badge/arXiv-2022-red" alt="CVPR Badge">
   </a>
 </li>
 
@@ -379,16 +379,9 @@ Language Models</b></i>, Mei et al.,<a href="https://arxiv.org/abs/2507.13334" t
 </li>
 
 <li>
-  <i><b>AutoGPT++: Enhanced prompt chaining for multi-agent collaboration</b></i>, Wang et al.,
-  <a href="https://www.jair.org/index.php/jair/article/view/2025" target="_blank">
-    <img src="https://img.shields.io/badge/Journal-2025-green" alt="Journal Badge">
-  </a>
-</li>
-
-<li>
   <i><b>ChatDev: Collaborative software development with LLM agents</b></i>, Li et al.,
-  <a href="https://openreview.net/forum?id=ChatDev2024" target="_blank">
-    <img src="https://img.shields.io/badge/NeurIPS-2024-purple" alt="NeurIPS Badge">
+  <a href="https://arxiv.org/abs/2307.07924" target="_blank">
+    <img src="https://img.shields.io/badge/arXiv-2023-red" alt="NeurIPS Badge">
   </a>
 </li>
 
@@ -450,7 +443,7 @@ Language Models</b></i>, Mei et al.,<a href="https://arxiv.org/abs/2507.13334" t
 <li>
   <i><b>BLIP: Bootstrapping language-image pre-training for unified vision-language understanding and generation</b></i>, Li et al.,
   <a href="https://arxiv.org/abs/2201.12086" target="_blank">
-    <img src="https://img.shields.io/badge/ICML-2022-purple" alt="ICML Badge">
+    <img src="https://img.shields.io/badge/arXiv-2022-red" alt="ICML Badge">
   </a>
 </li>
 
@@ -462,79 +455,9 @@ Language Models</b></i>, Mei et al.,<a href="https://arxiv.org/abs/2507.13334" t
 </li>
 
 <li>
-  <i><b>High-fidelity memory transformer for long-term context storage</b></i>, Li et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/NeurIPS-2024-purple" alt="NeurIPS Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Hierarchical memory transformer for context-aware AI</b></i>, Zhao et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/Neural-2025-purple" alt="Neural Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Multidimensional context summarization in AI assistants</b></i>, Lee et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/ICAI-2025-purple" alt="ICAI Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Hierarchical context summaries for conversational systems</b></i>, Kumar et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/AAAI-2024-purple" alt="AAAI Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Effective schema extraction for large-scale context management</b></i>, Wang et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/ACM-2025-orange" alt="ACM Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Schema-aware context representation for multi-agent systems</b></i>, Nguyen et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/IJCAI-2025-purple" alt="IJCAI Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Hierarchical memory techniques for large-scale conversational AI</b></i>, Singh et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/ICLR-2025-purple" alt="ICLR Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Autogpt: Autonomous agents with iterative prompting</b></i>, Torres et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/AI_Systems-2024-green" alt="AI_Systems Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Chatdev++: Scalable multi-agent software development with prompt context embedding</b></i>, Liu et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/ACM-2025-orange" alt="ACM Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Blackboard++: Topic-segmented shared memory for scalable multi-agent systems</b></i>, Sun et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/IJCAI-2025-purple" alt="IJCAI Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Blackboard memory for multi-agent coordination</b></i>, Kim et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/AAAI-2024-purple" alt="AAAI Badge">
+  <i><b>HMT: Hierarchical Memory Transformer for Efficient Long Context Language Processing</b></i>, He et al.,
+  <a href="https://arxiv.org/abs/2405.06067" target="_blank">
+    <img src="https://img.shields.io/badge/arXiv-2024-red" alt="Neural Badge">
   </a>
 </li>
 
@@ -553,72 +476,9 @@ Language Models</b></i>, Mei et al.,<a href="https://arxiv.org/abs/2507.13334" t
 </li>
 
 <li>
-  <i><b>Databridge: Adapter-based context integration across AI systems</b></i>, Kim et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/AAAI-2024-purple" alt="AAAI Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Unicontext: Unified context representation for interoperable AI systems</b></i>, Li et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/AI_Journal-2025-green" alt="AI_Journal Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Json-context: Standardized schema for cross-agent communication</b></i>, Wang et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/Journal-2025-green" alt="Journal Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>ContextAPI: A unified API for cross-system context exchange</b></i>, Patel et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/ACM-2024-orange" alt="ACM Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Natural language context exchange for human-AI collaboration</b></i>, Chen et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/ACM-2025-orange" alt="ACM Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Summarizing context for cross-agent communication</b></i>, Smith et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/EMNLP-2024-purple" alt="EMNLP Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>VecContext: Semantic vector representations for context sharing in AI systems</b></i>, Xu et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/Neural-2025-green" alt="Neural Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Semantic vectors for multi-system context interoperability</b></i>, Huang et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/NeurIPS-2024-purple" alt="NeurIPS Badge">
-  </a>
-</li>
-
-<li>
   <i><b>Long-term memory: The foundation of AI self-evolution</b></i>, Jin et al.,
   <a href="https://arxiv.org/abs/2410.15665" target="_blank">
     <img src="https://img.shields.io/badge/arXiv-2024-red" alt="arXiv Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Personalized AI agents through conversational memory</b></i>, Wei et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/Nature_Machine_Intelligence-2025-green" alt="Nature Machine Intelligence Badge">
   </a>
 </li>
 
@@ -630,50 +490,36 @@ Language Models</b></i>, Mei et al.,<a href="https://arxiv.org/abs/2507.13334" t
 </li>
 
 <li>
-  <i><b>Interactive preference elicitation for conversational AI systems</b></i>, Liu et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/CHI-2025-green" alt="CHI Badge">
-  </a>
-</li>
-
-<li>
   <i><b>Tree of thoughts: Deliberate problem solving with large language models</b></i>, Yao et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/ICLR-2025-purple" alt="ICLR Badge">
-  </a>
-</li>
-
-<li>
-  <i><b>Proactive assistance in code development: Detecting user struggles</b></i>, Kim et al.,
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/ICSE-2025-blue" alt="ICSE Badge">
+  <a href="https://arxiv.org/pdf/2305.10601" target="_blank">
+    <img src="https://img.shields.io/badge/arXiv-2023-red" alt="ICLR Badge">
   </a>
 </li>
 
 <li>
   <i><b>Flexible brain–computer interfaces</b></i>, Tang et al.,
-  <a href="#" target="_blank">
+  <a href="https://www.nature.com/articles/s41928-022-00913-9" target="_blank">
     <img src="https://img.shields.io/badge/Nature_Electronics-2023-green" alt="Nature Electronics Badge">
   </a>
 </li>
 
 <li>
   <i><b>A memristor-based adaptive neuromorphic decoder for brain–computer interfaces</b></i>, Liu et al.,
-  <a href="#" target="_blank">
+  <a href="https://www.nature.com/articles/s41928-025-01340-2" target="_blank">
     <img src="https://img.shields.io/badge/Nature_Electronics-2025-green" alt="Nature Electronics Badge">
   </a>
 </li>
 
 <li>
   <i><b>Non-invasive brain-computer interfaces: state of the art and trends</b></i>, Edelman et al.,
-  <a href="#" target="_blank">
+  <a href="https://ieeexplore.ieee.org/document/10646518" target="_blank">
     <img src="https://img.shields.io/badge/IEEE-2024-blue" alt="IEEE Badge">
   </a>
 </li>
 
 <li>
   <i><b>Affective brain–computer interfaces (abcis): A tutorial</b></i>, Wu et al.,
-  <a href="#" target="_blank">
+  <a href="https://ieeexplore.ieee.org/document/10138775" target="_blank">
     <img src="https://img.shields.io/badge/IEEE-2023-blue" alt="IEEE Badge">
   </a>
 </li>
@@ -687,14 +533,14 @@ Language Models</b></i>, Mei et al.,<a href="https://arxiv.org/abs/2507.13334" t
 
 <li>
   <i><b>Evolution and prospects of foundation models: From large language models to large multimodal models</b></i>, Chen et al.,
-  <a href="#" target="_blank">
+  <a href="https://doi.org/10.32604/cmc.2024.052618" target="_blank">
     <img src="https://img.shields.io/badge/Computers-2024-blue" alt="Computers Badge">
   </a>
 </li>
 
 <li>
   <i><b>Survey on explainable AI: From approaches, limitations and applications aspects</b></i>, Yang et al.,
-  <a href="#" target="_blank">
+  <a href="https://doi.org/10.1007/s44230-023-00038-y" target="_blank">
     <img src="https://img.shields.io/badge/Human-Centric_Intelligent_Systems-2023-green" alt="HCIS Badge">
   </a>
 </li>
