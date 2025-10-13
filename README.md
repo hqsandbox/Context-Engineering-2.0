@@ -78,9 +78,11 @@ In the Gemini CLI example, the explicit interaction is the user's command input,
 
 **Definition 3 (Context)**
 For a given user-application interaction, Context is defined as:
+
 $$
 C = \bigcup_{e \in \mathcal{E}_{\text{rel}}} \text{Char}(e)
 $$
+
 where $\mathcal{E}_{\text{rel}} \subseteq \mathcal{E}$ is the set of entities considered relevant to the interaction.
 
 This captures context as **“any information that can be used to characterize the situation of entities that are considered relevant to the interaction between a user and an application”**.
@@ -88,14 +90,18 @@ In the same example, $\mathcal{E}_{\text{rel}}$ can include the user, the Gemini
 
 **Definition 4 (Context Engineering)**
 Context engineering is the systematic process of designing and optimizing context collection, storage, management, and usage to enhance machine understanding and their task performance. Formally, it can be defined as:
+
 $$
 \text{CE}: (C, \mathcal{T}) \rightarrow f_{\text{context}}
 $$
+
 where $C$ denotes the raw contextual information as defined in Equation (2), $\mathcal{T}$ represents the target task or application domain, and $f_{\text{context}}$ is the resulting context processing function that transforms and optimizes context representations for improved task performance.
 $f_{\text{context}}$ encompasses a flexible composition of context processing operations:
+
 $$
 f_{\text{context}}(C) = \mathcal{F}(\phi_1, \phi_2, \ldots, \phi_n)(C)
 $$
+
 where $\mathcal{F}$ represents a composition function that combines various context engineering operations ${\phi_i}$.
 
 ---
