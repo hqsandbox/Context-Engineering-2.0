@@ -541,7 +541,7 @@ Language Models</b></i>, Mei et al.,<a href="https://arxiv.org/abs/2507.13334" t
 <li>
   <i><b>Survey on explainable AI: From approaches, limitations and applications aspects</b></i>, Yang et al.,
   <a href="https://doi.org/10.1007/s44230-023-00038-y" target="_blank">
-    <img src="https://img.shields.io/badge/Human-Centric_Intelligent_Systems-2023-green" alt="HCIS Badge">
+    <img src="https://img.shields.io/badge/Springer-2023-yellowgreen" alt="Springer Badge">
   </a>
 </li>
 
